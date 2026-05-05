@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+npm-debug.log
+
+# Variables d'environnement (TRÈS IMPORTANT !)
+.env
+.env.local
+.env.production
+
+# Build
+/savlinkr/build
+/savlinkr/dist
+/savlinkr-backend/dist
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Laravel
+/savlinkr-backend/vendor/
+/savlinkr-backend/storage/logs/
+/savlinkr-backend/bootstrap/cache/

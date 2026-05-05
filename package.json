@@ -1,0 +1,17 @@
+{
+    "name": "savlinkr-root",
+    "version": "1.0.0",
+    "description": "Root package to manage SavLinkr frontend and backend",
+    "scripts": {
+        "start": "npm start --prefix savlinkr",
+        "frontend": "npm start --prefix savlinkr",
+        "backend": "php savlinkr-backend/artisan serve",
+        "backend-install": "composer install --working-dir=savlinkr-backend",
+        "frontend-install": "npm install --prefix savlinkr",
+        "install-all": "npm run frontend-install && npm run backend-install",
+        "dev": "npx concurrently \"npm run frontend\" \"npm run backend\""
+    },
+    "devDependencies": {
+        "concurrently": "^9.1.2"
+    }
+}
